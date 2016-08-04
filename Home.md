@@ -1,4 +1,4 @@
-#### Update Production
+### Update Production
 
 *Update `mbc-transactional-email`*
 
