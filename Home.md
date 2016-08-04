@@ -1,6 +1,6 @@
 ### Update Production
 
-*Update `mbc-transactional-email`*
+**Update `mbc-transactional-email`**
 
 - Once a change has been made to the master branch of a repo that needs to be deployed to production.
 - Pause the queue that attached to the consumer that’s to be updated.
