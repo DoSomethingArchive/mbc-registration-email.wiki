@@ -20,3 +20,4 @@
   - `sudo start mbc-transactional-email-01`
   - `sudo start mbc-transactional-email-02`
   - `sudo start mbc-transactional-email-03`
+- Keep an eye on `deadLetterQueue`
