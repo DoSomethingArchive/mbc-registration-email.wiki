@@ -9,10 +9,13 @@
 
 > 2b. Use the alias `mb` to change users and directories
 
-2c. `sudo stop mbc-transactional-email-01`
-2d. Note, there’s often more than once daemon  running. Check with `ps axkjf` to see listing of all daemon processes on server.
-2e. `sudo stop mbc-transactional-email-02`
-2f. `sudo stop mbc-transactional-email-03`
+> 2c. `sudo stop mbc-transactional-email-01`
+
+> 2d. Note, there’s often more than once daemon  running. Check with `ps axkjf` to see listing of all daemon processes on server.
+
+> 2e. `sudo stop mbc-transactional-email-02`
+
+> 2f. `sudo stop mbc-transactional-email-03`
 
 3. Pull the updated files by changing directory to `mbc-transactional-email`, `git pull`
 4. Rebuild with updated packages: `composer update` or to be safe:
