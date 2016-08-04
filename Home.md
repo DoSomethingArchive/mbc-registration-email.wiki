@@ -2,14 +2,11 @@
 
 *Update `mbc-transactional-email`*
 
-1. Once a change has been made to the master branch of a repo that needs to be deployed to production.
-2. Pause the queue that attached to the consumer that’s to be updated.
-
-> 2a. ssh to `mbc-php`
-
-> 2b. Use the alias `mb` to change users and directories
-
-> 2c. `sudo stop mbc-transactional-email-01`
+- Once a change has been made to the master branch of a repo that needs to be deployed to production.
+- Pause the queue that attached to the consumer that’s to be updated.
+  - ssh to `mbc-php`
+  - Use the alias `mb` to change users and directories
+  - `sudo stop mbc-transactional-email-01`
 
 > 2d. Note, there’s often more than once daemon  running. Check with `ps axkjf` to see listing of all daemon processes on server.
 
