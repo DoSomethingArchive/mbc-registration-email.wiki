@@ -6,7 +6,9 @@
 2. Pause the queue that attached to the consumer that’s to be updated.
 
 2a. ssh to `mbc-php`
+
 2b. Use the alias `mb` to change users and directories
+
 2c. `sudo stop mbc-transactional-email-01`
 2d. Note, there’s often more than once daemon  running. Check with `ps axkjf` to see listing of all daemon processes on server.
 2e. `sudo stop mbc-transactional-email-02`
